@@ -6,35 +6,15 @@
    {% block content %}
 
    <h1>Login Form </h1>
-     <form action="{% url 'signin' %}" method="post">
+
+     <form method="post">
        {% csrf_token %}
-       
-       <label for="username">Username</label>
-       
-       <br>
-       <input type="text" name="username" id="username" placeholder="Enter your username">
-              
-              <br>
-              <br>
-              <label for="username">Password</label>
-              <br>
-              <input type="password" name="password" id="password" placeholder="Enter your password">
-              
-              <br>
-              <br>
-              <button type="submit">Submit</button>
-              <br>
-
-
+       <label for="username">Username</label><br>
+         <input type="text" name="username" id="username" placeholder="Enter your username"><br><br>
+               <label for="username">Password</label><br>
+               <input type="password" name="password" id="password" placeholder="Enter your password"><br><br>
+            <button type="submit">Submit</button><br>
      </form>
-     {% if messages %}
 
-{% for message in messages %}
-
-   <p>{{message}}</p>
-
-{% endfor %}
-
-{% endif %}
-    
+    <p>Don't have an account? <a href="{% url 'registration' %}">Sign up here</a></p>
 {% endblock %}

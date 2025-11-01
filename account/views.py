@@ -49,5 +49,5 @@ def signin(request):
     
 def user_logout(request):
     logout(request)  
-    return redirect('signin') 
+    return redirect('login') 
     

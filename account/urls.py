@@ -1,9 +1,9 @@
 from django.urls import path
-from . import views
+from . views import register, signin, signin,user_logout
 
 urlpatterns = [
-    path('registration/', views.register, name='registration'),
-    path('login/', views.signin, name='login'),   
-    path('signin/', views.signin, name='signin'), 
-    path('logout/', views.user_logout, name='logout'),
+    path('registration/', register, name='registration'),
+       
+    path('login/', signin, name='login'), 
+    path('logout/', user_logout, name='logout'),
 ]
